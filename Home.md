@@ -7,3 +7,7 @@
 
 # Future TODO
 * add `type` to `Card` model (e.g. Virus, Game, Punishment)
+* style admin panel
+* add metrics
+  * total games played
+  * average number of players per game
