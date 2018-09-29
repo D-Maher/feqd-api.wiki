@@ -1,0 +1,6 @@
+# TODO
+* add `min_number_of_players` to `Card` model
+* protect API
+* make a few decks
+* make a BUNCH of cards (CSV import)
+* add co
